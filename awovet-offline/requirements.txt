@@ -1,0 +1,9 @@
+scikit-learn>=1.3
+scipy>=1.10
+numpy>=1.24
+
+# Added in later steps (model layer):
+# llama-cpp-python>=0.2
+
+# Added in later steps (UI):
+# streamlit>=1.30
